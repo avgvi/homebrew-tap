@@ -1,25 +1,25 @@
 class Hopback < Formula
   desc "Find, resume and fork coding-agent sessions across Claude Code, Codex and more"
   homepage "https://github.com/avgvi/hopback"
-  version "0.2.1"
+  version "0.2.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/avgvi/hopback/releases/download/v0.2.1/hopback-aarch64-apple-darwin.tar.xz"
-      sha256 "234af12367e8c88a9493e1843f9269a7534a0e00a6fee365cd357c258fc1da58"
+      url "https://github.com/avgvi/hopback/releases/download/v0.2.2/hopback-aarch64-apple-darwin.tar.xz"
+      sha256 "9c61c696bf502a617736593763d4600365bdb04bcf176ab80a4103304010286e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/avgvi/hopback/releases/download/v0.2.1/hopback-x86_64-apple-darwin.tar.xz"
-      sha256 "9f19afa4aaefc11426a22e742750b09e0530a47a08f88cf019fe0c0bac0922a5"
+      url "https://github.com/avgvi/hopback/releases/download/v0.2.2/hopback-x86_64-apple-darwin.tar.xz"
+      sha256 "fb82352b95342440cb8d6ce59e5da662af68f2677dd6513836b2f3fef00de297"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/avgvi/hopback/releases/download/v0.2.1/hopback-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "753c4f785e2c965d47ecb5664fd6977c1af0082add2ba7b30dfb45f2537417b0"
+      url "https://github.com/avgvi/hopback/releases/download/v0.2.2/hopback-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "7b768a9e051420df06f17b4f7824188def0f0796a5e9fc5fa35a244f8316f076"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/avgvi/hopback/releases/download/v0.2.1/hopback-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a0a6f92e2df97aaa08667c7823a136b720b5a5d384668b96f1a81042a67bf1ab"
+      url "https://github.com/avgvi/hopback/releases/download/v0.2.2/hopback-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4d5033552c92e9b5c16d11666a2d9daed5d19907ea5dcf37f0cb8e67342d18ae"
     end
   end
   license "MIT"
